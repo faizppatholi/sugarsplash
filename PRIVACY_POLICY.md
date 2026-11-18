@@ -1,9 +1,6 @@
 # Privacy Policy for Sugar Splash
 
 **Effective Date:** November 18, 2026  
-**Developer:** [Developer / Studio Name]  
-**Contact Email:** muhammedfaizppatholi@gmail.com  
-**Package Name:** com.faiz.SugarSplash
 
 ## 1. Overview
 
@@ -23,7 +20,7 @@ Sugar Splash displays banner and interstitial advertisements powered by Google A
 
 When displaying ads, Google AdMob may automatically collect and process certain information, including:
 
-- **Advertising Identifiers:** Such as the Android Advertising ID (AD_ID), subject to your consent choices and device privacy settings.
+- **Advertising Identifiers:** Such as the Android Advertising ID, subject to your consent choices and device privacy settings.
 - **Device & Network Information:** Device model, operating system version, language, basic network connection status, and IP address (used for approximate region, fraud prevention, and frequency capping).
 - **Ad Interaction & Diagnostics:** Impressions, ad clicks, and performance metrics.
 
@@ -36,10 +33,8 @@ For more information on how Google uses data from apps that use Google AdMob:
 
 **Consent Management:** Where required by regional regulations, such as the EEA/UK GDPR or applicable US state privacy laws, a consent dialog may be presented on first launch. You can review or change your ad privacy preferences at any time by opening the Sweet Guide (?) menu inside the App and tapping **Ad Privacy Choices**, when available in your region.
 
-**Device Settings:** You can reset or delete your Android Advertising ID or opt out of personalized ads in your Android device settings:
+Device Settings: You can reset or delete your Android Advertising ID or opt out of personalized ads in your Android device settings (typically under Settings > Google > Ads or Settings > Privacy > Ads).
 
-- **Google → Ads**, or
-- **Privacy → Ads**, depending on your Android version.
 
 ## 6. App Permissions
 
@@ -47,7 +42,7 @@ The App uses standard network permissions (`INTERNET` and `ACCESS_NETWORK_STATE`
 
 ## 7. Children's Privacy
 
-Sugar Splash is intended for a general audience ages 13 and older and is not directed to children under 13. We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided personal data, contact us at muhammedfaizppatholi@gmail.com so we can address it promptly.
+Sugar Splash is intended for a general audience ages 13 and older and is not directed to children under 13. We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided personal data, contact us at programmingdevoloper@gmail.com so we can address it promptly.
 
 ## 8. Changes to This Privacy Policy
 
@@ -57,7 +52,7 @@ We may update this Privacy Policy from time to time to reflect app updates or le
 
 If you have questions or concerns about this Privacy Policy, contact:
 
-**Email:** muhammedfaizppatholi@gmail.com
+**Email:** programmingdevoloper@gmail.com
 
 ## Google Play Console Data Safety Notes
 
